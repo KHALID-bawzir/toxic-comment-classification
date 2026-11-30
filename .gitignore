@@ -1,18 +1,15 @@
-# Jupyter
 .ipynb_checkpoints/
 __pycache__/
 
-# Large files
 *.npy
 *.zip
 *.keras
 *.weights.h5
+!outputs/2_classical_em_dl/*.keras
 
-# Dataset
 data/*
 !data/README.md
 notebooks/train.csv
 
-# DeBERTa outputs (keep CSV only)
 /outputs/3_classical_roberta_tl/*
 !/outputs/3_classical_roberta_tl/*.csv
