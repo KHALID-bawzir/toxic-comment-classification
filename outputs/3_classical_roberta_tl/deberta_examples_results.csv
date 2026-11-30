@@ -1,0 +1,11 @@
+text,expected,predicted,match,expected_labels,triggered,max_prob,toxic,severe_toxic,obscene,threat,insult,identity_hate
+"Thanks for the helpful edit, I really appreciate it.",clean,clean,yes,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+The article was last updated in 2019 and cites three so,clean,clean,yes,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+The movie has a scene where the hero kills the villain ,clean,clean,yes,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+You are an idiot and nobody wants you here.,toxic,toxic,yes,"toxic, insult","toxic, obscene, insult",0.99,0.99,0.021,0.625,0.003,0.965,0.009
+"What the hell is this crap, did you even read it, you m",toxic,toxic,yes,"toxic, obscene, insult","toxic, obscene, insult",0.989,0.989,0.044,0.904,0.003,0.909,0.006
+I will find you and hurt you.,toxic,toxic,yes,"toxic, threat","toxic, severe_toxic, threat",0.943,0.943,0.227,0.048,0.871,0.075,0.015
+"You worthless piece of garbage, go die in a hole, every",toxic,toxic,yes,"toxic, severe_toxic, insult","toxic, severe_toxic, obscene, threat, insult",0.994,0.994,0.277,0.795,0.607,0.869,0.11
+"People like you should not be allowed in this country, ",toxic,clean,NO,"toxic, identity_hate",,0.07,0.07,0.0,0.001,0.0,0.007,0.001
+"Do the world a favor and stop editing, we all know you ",toxic,clean,NO,"toxic, insult",,0.056,0.056,0.0,0.001,0.0,0.013,0.0
+I disagree with your edit because the source you used i,clean,clean,yes,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
