@@ -1,3 +1,5 @@
+![Toxic Comment Classification](assets/banner.png)
+
 # Toxic Comment Classification
 
 ## 1. Project Overview
