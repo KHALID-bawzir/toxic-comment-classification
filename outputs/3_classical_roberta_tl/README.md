@@ -10,7 +10,7 @@ The trained model is hosted on Hugging Face rather than being stored in this Git
 
 You can access and download the trained model from Hugging Face:
 
-**[DeBERTa-v3-base – Toxic Comments](https://huggingface.co/KHD611/RoBERTa-v3-Toxic-Comments)**
+**[DeBERTa-v3-base – Toxic Comments](https://huggingface.co/KHD611/DeBERTa-v3-Toxic-Comments)**
 
 ## Load the Model
 
@@ -23,7 +23,7 @@ os.environ["KERAS_BACKEND"] = "tensorflow"
 import keras
 
 model = keras.saving.load_model(
-    "hf://KHD611/RoBERTa-v3-Toxic-Comments"
+    "hf://KHD611/DeBERTa-v3-Toxic-Comments"
 )
 ```
 
