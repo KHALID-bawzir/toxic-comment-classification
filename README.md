@@ -506,7 +506,7 @@ This section compares the three trained models under identical conditions: the s
 - Each model received the input format it was trained on: cleaned text for TF-IDF and BiGRU, and original text for DeBERTa.
 - Per-label thresholds were selected on the validation set using the Precision-Recall curve (maximizing F1), then applied to the test set, for every model.
 - Inference time was measured on 1,000 test comments (median of 5 runs after a warm-up run), both for the model alone and end-to-end, which includes text cleaning and tokenization.
-- Hardware used for timing: **XX (CPU / GPU model)**.
+- Hardware used for timing: **AMD Ryzen 7 CPU, 16 GB RAM, NVIDIA GeForce RTX 4060 (8 GB VRAM)**.
 
 ### 6.3 Results
 
